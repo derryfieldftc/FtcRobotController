@@ -10,7 +10,7 @@ public class Intake extends RobotPart {
 
     public Intake(OpMode opMode) {
         super(opMode);
-        intake = hardwareMap.dcMotor.get(Part.intakeMotor.name);
+        intake = hardwareMap.dcMotor.get(Part.intake.name);
         intake.setDirection(DcMotorSimple.Direction.FORWARD);
         intake.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.FLOAT);
     }

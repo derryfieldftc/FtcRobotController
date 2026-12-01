@@ -67,7 +67,7 @@ public class RobotPart {
 		MotorBL("motorBL", DcMotor.class),
 		LimeLight("limelight", Limelight3A.class),
 		// TODO! make this list exhaustive
-		intakeMotor("intakeMotor", DcMotor.class),;
+		intake("intake", DcMotor.class),;
 		public final String name;
 		public final Class<? extends HardwareDevice> type;
 
